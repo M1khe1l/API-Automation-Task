@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="full_test" verbose="2">
 
+<suite name="full_test" parallel="methods" thread-count="4" verbose="1">
+    <test name="UsersApiTests">
+        <classes>
+            <class name="tests.UsersCrudTest"/>
+            <class name="tests.UsersResponseBodyTest"/>
+            <class name="tests.UsersResponseHeaderTest"/>
+            <class name="tests.UsersStatusCodeTest"/>
+        </classes>
+    </test>
 </suite>

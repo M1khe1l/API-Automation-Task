@@ -10,23 +10,6 @@ Automated API tests for the `/users` resource of the [JSONPlaceholder](https://j
 - Hamcrest — assertion matchers
 - Maven — build & dependency management
 
-## Project Structure
-
-src/test/java/
-├── constants/
-│ └── Endpoints.java # API base URL and endpoint paths
-├── model/
-│ └── User.java # POJO used for CRUD request/response bodies
-├── tests/
-│ ├── BaseTest.java # shared RequestSpecification setup
-│ ├── UsersCrudTest.java # bonus: Create/Read/Update/Delete tests
-│ ├── UsersResponseBodyTest.java
-│ ├── UsersResponseHeaderTest.java
-│ └── UsersStatusCodeTest.java
-├── resources
-  └── testng.xml # suite configuration (parallel execution)
-
-
 ## What's Covered
 
 - **Status code validation** — `GET /users` returns `200 OK`

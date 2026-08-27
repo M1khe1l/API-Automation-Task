@@ -5,9 +5,9 @@ Automated API tests for the `/users` resource of the [JSONPlaceholder](https://j
 ## Tech Stack
 
 - Java 17
-- [Rest Assured](https://rest-assured.io/) 5.4.0 — HTTP client & response validation
-- TestNG 7.10.1 — test framework & parallel execution
-- Hamcrest — assertion matchers
+- [Rest Assured](https://rest-assured.io/) 6.0.1 — HTTP client & response validation
+- TestNG 7.12.0 — test framework & parallel execution
+- Gson 2.14.0 —  serializing Java objects
 - Maven — build & dependency management
 
 ## What's Covered
